@@ -3,6 +3,8 @@ const clipTitle = document.querySelector("#current-clip-title");
 const clipDescription = document.querySelector("#current-clip-description");
 const clipButtons = Array.from(document.querySelectorAll(".clips-list button"));
 
+player.addEventListener("contextmenu", (event) => event.preventDefault());
+
 for (const button of clipButtons) {
   button.addEventListener("click", () => {
     if (button.getAttribute("aria-pressed") === "true") {
