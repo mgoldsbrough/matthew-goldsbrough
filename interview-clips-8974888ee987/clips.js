@@ -13,7 +13,7 @@ for (const button of clipButtons) {
 
     player.pause();
     player.poster = `media/${button.dataset.file}.jpg`;
-    player.src = `media/${button.dataset.file}.mp4`;
+    player.src = `media/${button.dataset.file}.mp4?v=20261212`;
     player.load();
 
     clipTitle.textContent = button.querySelector(".clip-name").textContent;
