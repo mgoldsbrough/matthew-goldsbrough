@@ -315,14 +315,6 @@ h1 {
   letter-spacing: -0.018em;
 }
 
-.intro p + p {
-  max-width: 65ch;
-  margin-top: 1.25rem;
-  font-size: clamp(1.05rem, 1.7vw, 1.3rem);
-  line-height: 1.5;
-  letter-spacing: normal;
-}
-
 .section {
   display: grid;
   grid-template-columns: minmax(220px, 0.38fr) minmax(0, 1fr);
@@ -370,6 +362,11 @@ h3 {
 
 .focus-grid article {
   border-top: 8px solid var(--midnight);
+}
+
+.focus-grid .focus-wide {
+  grid-column: 1 / -1;
+  min-height: 0;
 }
 
 .focus-grid article:nth-child(3n + 2) {
